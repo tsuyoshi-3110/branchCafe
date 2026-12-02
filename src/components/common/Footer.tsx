@@ -255,11 +255,11 @@ export default function Footer() {
               className="transition-opacity hover:opacity-80"
             >
               <Image
-                src="/ogpLogo.png"
+                src="/footer-logo.png"
                 alt={t.siteAlt}
                 width={iconSize}
                 height={iconSize}
-                className="object-contain"
+                className="object-contain rounded-xl"
               />
             </a>
           </nav>
